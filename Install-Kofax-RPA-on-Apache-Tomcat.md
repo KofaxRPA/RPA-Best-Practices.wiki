@@ -9,5 +9,7 @@ You need to install Kofax RPA on Tomcat to get access to
 ## Install Kofax RPA on Tomcat on Windows
 1. Download and install Java RE 8 from https://www.oracle.com/java/technologies/javase-jre8-downloads.html.
 1. Download and install Apache Tomcat 8.5 from https://tomcat.apache.org/download-80.cgi
-1. Download and install Kofax RPA from https://delivery.kofax.com. Make sure that **Management Console WAR** is selected in the installation.
+1. Download and install Kofax RPA from https://delivery.kofax.com.  
+Make sure that **Management Console WAR** is selected in the installation.
 1. Install your Database System (Microsoft SQL Server, MySQL, etc)
+  1. Make sure your firewall is open for the required ports. EG SQL Server https://docs.microsoft.com/en-us/sql/sql-server/install/configure-the-windows-firewall-to-allow-sql-server-access?view=sql-server-ver15
