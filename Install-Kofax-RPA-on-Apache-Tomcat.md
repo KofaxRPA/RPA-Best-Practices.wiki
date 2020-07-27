@@ -1,0 +1,13 @@
+Kofax RPA should be installed on Apache Tomcat for security, scalability, high availability and disaster recovery.
+You need to install Kofax RPA on Tomcat to get access to
+* Kapplets
+* Robot Filesystem
+* Access to SQL Server, Oracle, etc databases for your production databases
+* SAML for user management.
+* Audit log. (see chapter 8 of Administrator's Guide)
+
+## Install Kofax RPA on Tomcat on Windows
+1. Download and install Java RE 8 from https://www.oracle.com/java/technologies/javase-jre8-downloads.html.
+1. Download and install Apache Tomcat 8.5 from https://tomcat.apache.org/download-80.cgi
+1. Download and install Kofax RPA from https://delivery.kofax.com. Make sure that **Management Console WAR** is selected in the installation.
+1. Install your Database System (Microsoft SQL Server, MySQL, etc)
