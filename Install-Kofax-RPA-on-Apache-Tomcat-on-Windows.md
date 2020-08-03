@@ -38,17 +38,18 @@ In the folder **c:\Program Files\Kofax RPA 11.0.0.1 241 x64\documentation\sql** 
   * Run the **logdb** scripts
 
 # Configure Management Console in Tomcat
-You will need to create the following file **C:\Program Files\Apache Software Foundation\Tomcat 8.5\conf\Catalina\localhost\ManagementConsole.xml** so that the Management Console can connect to the SQL Databases.
+You will need to create the following file **C:\Program Files\Apache Software Foundation\Tomcat 8.5\conf\Catalina\localhost\ManagementConsole.xml** so that the Management Console can connect to the SQL Databases.  
+Make sure that the change **username**, **password**, **servername** and **DatabaseName** in the XML file.  
 ## SQL Server Version
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <Context useHttpOnly="true">
 	<WatchedResource>WEB-INF/web.xml</WatchedResource>
 	<Resource name="jdbc/kapow/platform" auth="Container" type="javax.sql.DataSource" 
-		username="kapow" password="kapow"
+		username="*****" password="*****"
 		driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
 		validationQuery="SELECT 1" testOnBorrow="true"
-		url="jdbc:sqlserver://localhost\SQLEXPRESS_RPA:1433;databaseName=rpa_mc"/>
+		url="jdbc:sqlserver://localhost\*****:1433;databaseName=*****"/>
 </Context>
 ```
 ## MySQL Version
