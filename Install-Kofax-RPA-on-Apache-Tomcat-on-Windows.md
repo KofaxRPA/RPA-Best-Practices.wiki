@@ -18,8 +18,10 @@ Make sure that **Management Console WAR** is selected in the installation.
 1. Enable TCP/IP for Microsoft SQL Server in **Sql Server Configuration Manager**  
 ![image](https://user-images.githubusercontent.com/47416964/89208291-58e21180-d5bc-11ea-91f6-8333b4c820ca.png)
   1. Make sure your firewall is open for the required ports. Eg SQL Server https://docs.microsoft.com/en-us/sql/sql-server/install/configure-the-windows-firewall-to-allow-sql-server-access?view=sql-server-ver15
-  1. Check that port 1433 is configured under **IPAII**  
-![image](https://user-images.githubusercontent.com/47416964/89216380-964d9b80-d5ca-11ea-9988-251593fb95d8.png)
+  1. Check that TCP port=1433 under **IPAxx** which is pointed at IP Address 128.0.0.1. Leave TCP Dynamic Ports **empty**.  
+![image](https://user-images.githubusercontent.com/47416964/89217213-11fc1800-d5cc-11ea-8e9c-e13bc27dd42f.png)
+  1. Restart your SQL Server instance.  
+![image](https://user-images.githubusercontent.com/47416964/89216663-16740100-d5cb-11ea-9150-b9f172805c18.png)
 
   1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 8.5\lib**  
     * [Microsoft SQL Server JDBC Driver](https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-2017)  
