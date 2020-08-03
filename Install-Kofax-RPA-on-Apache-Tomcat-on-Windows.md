@@ -33,6 +33,33 @@ You will need to create 5 databases/Schemas for Kofax RPA
 You could put all of these together in one database, but is better to keep them separate. Kofax Analytics only needs to see the Log database - it should not be able to see robots or credentials data.  
 The Robot data database should definitely be separate, because robot developers need to have write access to it and it could potentially contain personal or customer information which underlay strong data security policies, and you definitely do not want robot developers have read/write/drop access to Management Console data. The audit database contains far more information than Kofax Analytics can or should see and is definitely not a database that robot developers should be able to see or edit, because they are also being audited!  
 # Create Database Tables
-In the folder **c:\Program Files\Kofax RPA 11.0.0.1 241 x64\documentation\sql** you will find the database scripts that you need to run in your SQL Management Tool. The tables in the folder **quartz** are used by the Management Console Scheduler and are needed.  
+In the folder **c:\Program Files\Kofax RPA 11.0.0.1 241 x64\documentation\sql** you will find the database scripts that you need to run in your SQL Management Tool.
+  * The Management Console requires both the **mc** script and  the **quartz** scheduler script.  
+  * Run the **logdb** scripts
 
-
+# Configure Management Console in Tomcat
+You will need to create the following file **C:\Program Files\Apache Software Foundation\Tomcat 8.5\conf\Catalina\localhost\ManagementConsole.xml** so that the Management Console can connect to the SQL Databases.
+## SQL Server Version
+```xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Context useHttpOnly="true">
+	<WatchedResource>WEB-INF/web.xml</WatchedResource>
+	<Resource name="jdbc/kapow/platform" auth="Container" type="javax.sql.DataSource" 
+		username="kapow" password="kapow"
+		driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+		validationQuery="SELECT 1" testOnBorrow="true"
+		url="jdbc:sqlserver://localhost\SQLEXPRESS_RPA:1433;databaseName=rpa_mc"/>
+</Context>
+```
+## MySQL Version
+```xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Context useHttpOnly="true">
+	<WatchedResource>WEB-INF/web.xml</WatchedResource>
+	<Resource name="jdbc/kapow/platform" auth="Container" type="javax.sql.DataSource" 
+		username="kapow" password="kapow"
+		driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+		validationQuery="SELECT 1" testOnBorrow="true"
+		url="jdbc:sqlserver://localhost\SQLEXPRESS:1433;databaseName=rpa_mc"/>
+</Context>
+```
