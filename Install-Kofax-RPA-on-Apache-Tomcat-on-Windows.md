@@ -16,3 +16,14 @@ Make sure that **Management Console WAR** is selected in the installation.
   This will put all 3 Tomcat applications **ManagementConsole.war**, **kapplets.war** and **rfs.war** into the **WebApps** folder.
 1. Install your Database System ([Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads), MySQL, etc)
   1. Make sure your firewall is open for the required ports. Eg SQL Server https://docs.microsoft.com/en-us/sql/sql-server/install/configure-the-windows-firewall-to-allow-sql-server-access?view=sql-server-ver15
+## Prepare Databases  
+You will need to create 5 databases/Schemas for Kofax RPA
+* Management Console database
+* Log database
+* Robot data database
+* Kapplet database
+* optional Audit Log database
+* optional Robot File System Database
+You could put all of these together in one database, but is better to keep them separate. Kofax Analytics only needs to see the Log database - it should not be able to see robots or credentials data.  
+The Robot data database should definitely be separate, because it could potentially contain personal or customer information which underlay strong data security policies, and you definitely do not want robot developers have read/write/drop access to Management Console data. The audit database contains far more information than Kofax Analytics can or should see.  
+
