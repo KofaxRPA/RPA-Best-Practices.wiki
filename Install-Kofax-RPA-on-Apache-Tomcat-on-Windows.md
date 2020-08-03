@@ -27,8 +27,12 @@ You will need to create 5 databases/Schemas for Kofax RPA
 * Kapplet database
 * optional Robot File System Database  
 * optional Audit Log database  
+* Optional Statistics Database for Kofax Analytics  
 ![image](https://user-images.githubusercontent.com/47416964/89187613-d0ed0f00-d59d-11ea-8479-193ebe17990e.png)
 
 You could put all of these together in one database, but is better to keep them separate. Kofax Analytics only needs to see the Log database - it should not be able to see robots or credentials data.  
 The Robot data database should definitely be separate, because robot developers need to have write access to it and it could potentially contain personal or customer information which underlay strong data security policies, and you definitely do not want robot developers have read/write/drop access to Management Console data. The audit database contains far more information than Kofax Analytics can or should see and is definitely not a database that robot developers should be able to see or edit, because they are also being audited!  
+# Create Database Tables
+In the folder **c:\Program Files\Kofax RPA 11.0.0.1 241 x64\documentation\sql** you will find the database scripts that you need to run in your SQL Management Tool. The tables in the folder **quartz** are used by the Management Console Scheduler and are needed.  
+
 
