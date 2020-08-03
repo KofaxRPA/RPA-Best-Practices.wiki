@@ -16,6 +16,9 @@ Make sure that **Management Console WAR** is selected in the installation.
   This will put all 3 Tomcat applications **ManagementConsole.war**, **kapplets.war** and **rfs.war** into the **WebApps** folder.
 1. Install your Database System ([Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads), MySQL, etc)
   1. Make sure your firewall is open for the required ports. Eg SQL Server https://docs.microsoft.com/en-us/sql/sql-server/install/configure-the-windows-firewall-to-allow-sql-server-access?view=sql-server-ver15
+  1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 8.5\lib**  
+    * [Microsoft SQL Server JDBC Driver](https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-2017)  
+    * [MySQL JDBC Connector](https://www.mysql.com/products/connector/)
 ## Prepare Databases  
 You will need to create 5 databases/Schemas for Kofax RPA
 * Management Console database
