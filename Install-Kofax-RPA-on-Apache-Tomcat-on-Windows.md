@@ -7,7 +7,7 @@ You need* to install Kofax RPA on Tomcat to get access to
 * Audit log. (see chapter 8 of Administrator's Guide)  
   
 \**The use of Kofax RPA without Apache Tomcat is officially **deprecated** by Kofax and **not** intended for production usage.*
-## Install Kofax RPA on Apache Tomcat on Windows
+## Install Prerequsite Software
 1. Check the [Technical Specifications](https://knowledge.kofax.com/Robotic_Process_Automation/00_Product_Documentation__User_Guides_and_Video_Tutorials/00_Kapow_Product_Documentation_Master/Kofax_RPA_11.0_Product_Documentation/All_Kofax_RPA_11.0_Product_Documentation) to find the versions of Java and Tomcat supported by Kofax RPA 
 1. Download and install Java RE 8 from https://www.oracle.com/java/technologies/javase-jre8-downloads.html.
 1. Download and install Apache Tomcat 8.5 from https://tomcat.apache.org/download-80.cgi
