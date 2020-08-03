@@ -15,9 +15,12 @@ You need* to install Kofax RPA on Tomcat to get access to
 Make sure that **Management Console WAR** is selected in the installation.  
   This will put all 3 Tomcat applications **ManagementConsole.war**, **kapplets.war** and **rfs.war** into the **WebApps** folder.
 1. Install your Database System ([Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads), MySQL, etc)
-1. Enable TCP/IP for Microsoft SQL Server in **Sql Server Configuration Manager**
+1. Enable TCP/IP for Microsoft SQL Server in **Sql Server Configuration Manager**  
 ![image](https://user-images.githubusercontent.com/47416964/89208291-58e21180-d5bc-11ea-91f6-8333b4c820ca.png)
   1. Make sure your firewall is open for the required ports. Eg SQL Server https://docs.microsoft.com/en-us/sql/sql-server/install/configure-the-windows-firewall-to-allow-sql-server-access?view=sql-server-ver15
+  1. Check that port 1433 is configured under **IPAII**  
+![image](https://user-images.githubusercontent.com/47416964/89216380-964d9b80-d5ca-11ea-9988-251593fb95d8.png)
+
   1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 8.5\lib**  
     * [Microsoft SQL Server JDBC Driver](https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-2017)  
     * [MySQL JDBC Connector](https://www.mysql.com/products/connector/)
