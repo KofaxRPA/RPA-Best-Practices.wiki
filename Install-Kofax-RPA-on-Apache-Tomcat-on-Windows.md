@@ -63,3 +63,8 @@ You will need to create the following file **C:\Program Files\Apache Software Fo
 		url="jdbc:sqlserver://localhost\SQLEXPRESS:1433;databaseName=rpa_mc"/>
 </Context>
 ```
+# Deploy Management Console to Tomcat
+1. Copy **"c:\Program Files\Kofax RPA 11.0.0.1 241 x64\WebApps\ManagementConsole.war"**
+to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"**
+1. *Stop* and *Start* Tomcat from the icon in the Notification Area on the Windows Taskbar.
+1. Open the Management Console at http://localhost:8080/ManagementConsole/
