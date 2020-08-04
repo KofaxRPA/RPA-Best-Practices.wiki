@@ -20,6 +20,7 @@ Make sure that **Management Console WAR** is selected in the installation.
   1. Make sure your firewall is open for the required ports. Eg SQL Server https://docs.microsoft.com/en-us/sql/sql-server/install/configure-the-windows-firewall-to-allow-sql-server-access?view=sql-server-ver15
   1. Check that TCP port=1433 under **IPAxx** which is pointed at IP Address 128.0.0.1. Leave TCP Dynamic Ports **empty**.  
 ![image](https://user-images.githubusercontent.com/47416964/89217213-11fc1800-d5cc-11ea-8e9c-e13bc27dd42f.png)
+https://www.youtube.com/watch?v=OTyuCc-r3iM
   1. Restart your SQL Server instance.  
 ![image](https://user-images.githubusercontent.com/47416964/89216663-16740100-d5cb-11ea-9150-b9f172805c18.png)
 
