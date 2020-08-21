@@ -5,7 +5,7 @@
 1. Drag the DAS icon from the **hidden icons** on the TaskBar to next to the clock so that you can always see it.  
 ![image](https://user-images.githubusercontent.com/47416964/90890949-31ac8200-e3bb-11ea-91b2-4318639ecfa8.png)   
 ![image](https://user-images.githubusercontent.com/47416964/90891001-4c7ef680-e3bb-11ea-8356-76b059be094e.png) 
-> * The icon is **gray** when not running nor connected to Management Console.
+  * The icon is **gray** when not running nor connected to Management Console.
 > * It is **blue** when connected to the Management Console
 > * It is **blue** and has a **black lock** when a robot is using the Desktop.
 1. Right-click on DAS to configure it.
