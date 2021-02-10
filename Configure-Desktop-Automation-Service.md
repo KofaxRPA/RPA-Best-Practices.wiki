@@ -43,7 +43,7 @@ If you are connecting to the Desktop Machine via **Remote Desktop** , make sure 
 1. Enter the **Cluster Name** and **Required Labels**. *Be careful of upper and lower case.*  
 ![image](https://user-images.githubusercontent.com/47416964/90895259-2b6dd400-e3c2-11ea-9bfa-ac6c79d356dc.png)
 1. Add a **Call Desktop Automation Workflow** Step to your robot and add the device to the **Required Devices**.  
-# Troublshooting
+# Troubleshooting
 If you have problems with the Robot connecting to DAS, do the following:  
 1. Make sure that if you have connected to the Desktop using Remote Desktop that the window is NOT minimized.
 1. Restart DAS by right-clicking its icon and selecting **Restart**.
