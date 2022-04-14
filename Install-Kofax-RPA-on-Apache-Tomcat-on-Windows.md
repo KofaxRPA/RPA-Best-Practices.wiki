@@ -11,6 +11,10 @@ You need* to install Kofax RPA on Tomcat to get access to
 1. Check the [11.0 Technical Specifications](https://knowledge.kofax.com/Robotic_Process_Automation/00_Product_Documentation__User_Guides_and_Video_Tutorials/00_Kapow_Product_Documentation_Master/Kofax_RPA_11.0_Product_Documentation/All_Kofax_RPA_11.0_Product_Documentation) [(11.2)](https://docshield.kofax.com/RPA/en_US/11.2.0_ea1ydbmwk9/print/KofaxRPATechnicalSpecifications_11.2.0_EN.pdf) to find the versions of Java and Tomcat supported by Kofax RPA 
 1. Download and install AdoptOpenJDK JRE 11.0.x from https://adoptium.net/temurin/releases.
 1. Download and install Apache Tomcat 8.5 from https://tomcat.apache.org/download-80.cgi
+1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 8.5\lib**  
+  * [Microsoft SQL Server JDBC Driver](https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-2017)  
+  * [PostgreSQL JDBC Driver](https://jdbc.postgresql.org/)  
+  * [MySQL JDBC Connector](https://www.mysql.com/products/connector/)
 1. Download and install Kofax RPA from https://delivery.kofax.com.  
 Make sure that **Management Console WAR** is selected in the installation.  
   This will put all 3 Tomcat applications **ManagementConsole.war**, **kapplets.war** and **rfs.war** into the **WebApps** folder.
@@ -25,10 +29,6 @@ https://www.youtube.com/watch?v=OTyuCc-r3iM
   1. Restart your SQL Server instance.  
 ![image](https://user-images.githubusercontent.com/47416964/89216663-16740100-d5cb-11ea-9150-b9f172805c18.png)
 
-  1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 8.5\lib**  
-    * [Microsoft SQL Server JDBC Driver](https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-2017)  
-    * [PostgreSQL JDBC Driver](https://jdbc.postgresql.org/) 
-    * [MySQL JDBC Connector](https://www.mysql.com/products/connector/)
 ## Prepare Databases  
 You will need to create 5 databases/Schemas for Kofax RPA
 * Management Console database
