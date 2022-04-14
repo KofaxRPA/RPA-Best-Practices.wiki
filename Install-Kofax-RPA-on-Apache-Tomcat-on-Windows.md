@@ -48,7 +48,7 @@ In the folder **c:\Program Files\Kofax RPA 11.0.0.1 241 x64\documentation\sql** 
   * Run the **logdb** scripts
 
 # Configure Management Console in Tomcat
-You will need to create the following file **C:\Program Files\Apache Software Foundation\Tomcat 8.5\conf\Catalina\localhost\ManagementConsole.xml** so that the Management Console can connect to the SQL Databases.  
+You will need to create the following file **C:\Program Files\Apache Software Foundation\Tomcat 8.5\conf\Catalina\localhost\ManagementConsole.xml** so that the Management Console can connect to the SQL Databases. See page 39 of [Administrator's Guide 11.2](https://docshield.kofax.com/RPA/en_US/11.2.0_ea1ydbmwk9/print/KofaxRPAAdministratorsGuide_EN.pdf).  
 Make sure that the change **username**, **password**, **servername** and **DatabaseName** in the XML file.  
 ## SQL Server Version
 ```xml
@@ -64,14 +64,17 @@ Make sure that the change **username**, **password**, **servername** and **Datab
 ```
 ## MySQL Version
 ```xml
-<?xml version="1.0" encoding="ISO-8859-1"?>
 <Context useHttpOnly="true">
-	<WatchedResource>WEB-INF/web.xml</WatchedResource>
-	<Resource name="jdbc/kapow/platform" auth="Container" type="javax.sql.DataSource" 
-		username="kapow" password="kapow"
-		driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
-		validationQuery="SELECT 1" testOnBorrow="true"
-		url="jdbc:sqlserver://localhost\SQLEXPRESS:1433;databaseName=rpa_mc"/>
+<!-- Default set of monitored resources -->
+<WatchedResource>WEB-INF/web.xml</WatchedResource>
+<Resource name="jdbc/kapow/platform" auth="Container"
+type="javax.sql.DataSource"
+maxTotal="100" maxIdle="30" maxWaitMillis="-1"
+validationQuery="/* ping */" testOnBorrow="true"
+username="MyUser" password="MyPassword"
+driverClassName="com.mysql.jdbc.Driver"
+url="jdbc:mysql://localhost:3306/KAPOW_MC?
+useUnicode=yes&amp;characterEncoding=UTF-8&amp;rewriteBatchedStatements=true"/>
 </Context>
 ```
 # Deploy Management Console to Tomcat
