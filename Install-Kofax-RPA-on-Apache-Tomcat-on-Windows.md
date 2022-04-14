@@ -67,14 +67,9 @@ Make sure that the change **username**, **password**, **servername** and **Datab
 <Context useHttpOnly="true">
 <!-- Default set of monitored resources -->
 <WatchedResource>WEB-INF/web.xml</WatchedResource>
-<Resource name="jdbc/kapow/platform" auth="Container"
-type="javax.sql.DataSource"
-maxTotal="100" maxIdle="30" maxWaitMillis="-1"
-validationQuery="/* ping */" testOnBorrow="true"
-username="MyUser" password="MyPassword"
-driverClassName="com.mysql.jdbc.Driver"
-url="jdbc:mysql://localhost:3306/KAPOW_MC?
-useUnicode=yes&amp;characterEncoding=UTF-8&amp;rewriteBatchedStatements=true"/>
+<Resource name="jdbc/kapow/platform" auth="Container" type="javax.sql.DataSource" maxTotal="100" maxIdle="30" maxWaitMillis="-1" 
+validationQuery="/* ping */" testOnBorrow="true" username="MyUser" password="MyPassword" driverClassName="com.mysql.jdbc.Driver"
+url="jdbc:mysql://localhost:3306/KAPOW_MC?useUnicode=yes&amp;characterEncoding=UTF-8&amp;rewriteBatchedStatements=true"/>
 </Context>
 ```
 # Deploy Management Console to Tomcat
