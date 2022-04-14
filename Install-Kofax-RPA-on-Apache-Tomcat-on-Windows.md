@@ -8,7 +8,7 @@ You need* to install Kofax RPA on Tomcat to get access to
   
 \**The use of Kofax RPA without Apache Tomcat is officially **deprecated** by Kofax and **not** intended for production usage.*
 ## Install Prerequsite Software
-1. Check the [11.0 Technical Specifications](https://knowledge.kofax.com/Robotic_Process_Automation/00_Product_Documentation__User_Guides_and_Video_Tutorials/00_Kapow_Product_Documentation_Master/Kofax_RPA_11.0_Product_Documentation/All_Kofax_RPA_11.0_Product_Documentation) [11.2](https://docshield.kofax.com/RPA/en_US/11.2.0_ea1ydbmwk9/print/KofaxRPATechnicalSpecifications_11.2.0_EN.pdf) to find the versions of Java and Tomcat supported by Kofax RPA 
+1. Check the [11.0 Technical Specifications](https://knowledge.kofax.com/Robotic_Process_Automation/00_Product_Documentation__User_Guides_and_Video_Tutorials/00_Kapow_Product_Documentation_Master/Kofax_RPA_11.0_Product_Documentation/All_Kofax_RPA_11.0_Product_Documentation) [(11.2)](https://docshield.kofax.com/RPA/en_US/11.2.0_ea1ydbmwk9/print/KofaxRPATechnicalSpecifications_11.2.0_EN.pdf) to find the versions of Java and Tomcat supported by Kofax RPA 
 1. Download and install AdoptOpenJDK JRE 11.0.x from https://adoptium.net/temurin/releases.
 1. Download and install Apache Tomcat 8.5 from https://tomcat.apache.org/download-80.cgi
 1. Download and install Kofax RPA from https://delivery.kofax.com.  
