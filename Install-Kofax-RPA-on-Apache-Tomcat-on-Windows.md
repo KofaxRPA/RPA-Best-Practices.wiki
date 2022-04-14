@@ -2,19 +2,19 @@ Kofax RPA should be installed on Apache Tomcat for security, scalability, high a
 You need* to install Kofax RPA on Tomcat to get access to
 * Kapplets
 * Robot Filesystem (RFS)
-* Access to SQL Server, MySQL, Oracle, etc databases for your production databases
-* SAML for user management.
+* Access to Microsoft SQL Server, Postgres, MySQL Oracle, etc databases for your production databases
+* [SAML](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) for user management.
 * Audit log. (see chapter 8 of Administrator's Guide)  
   
 \**The use of Kofax RPA without Apache Tomcat is officially **deprecated** by Kofax and **not** intended for production usage.*
 ## Install Prerequsite Software
-1. Check the [Technical Specifications](https://knowledge.kofax.com/Robotic_Process_Automation/00_Product_Documentation__User_Guides_and_Video_Tutorials/00_Kapow_Product_Documentation_Master/Kofax_RPA_11.0_Product_Documentation/All_Kofax_RPA_11.0_Product_Documentation) to find the versions of Java and Tomcat supported by Kofax RPA 
-1. Download and install Java RE 8 from https://www.oracle.com/java/technologies/javase-jre8-downloads.html.
+1. Check the [11.0 Technical Specifications](https://knowledge.kofax.com/Robotic_Process_Automation/00_Product_Documentation__User_Guides_and_Video_Tutorials/00_Kapow_Product_Documentation_Master/Kofax_RPA_11.0_Product_Documentation/All_Kofax_RPA_11.0_Product_Documentation) [11.2](https://docshield.kofax.com/RPA/en_US/11.2.0_ea1ydbmwk9/print/KofaxRPATechnicalSpecifications_11.2.0_EN.pdf) to find the versions of Java and Tomcat supported by Kofax RPA 
+1. Download and install AdoptOpenJDK JRE 11.0.x from https://adoptium.net/temurin/releases.
 1. Download and install Apache Tomcat 8.5 from https://tomcat.apache.org/download-80.cgi
 1. Download and install Kofax RPA from https://delivery.kofax.com.  
 Make sure that **Management Console WAR** is selected in the installation.  
   This will put all 3 Tomcat applications **ManagementConsole.war**, **kapplets.war** and **rfs.war** into the **WebApps** folder.
-1. Install your Database System ([Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads), MySQL, etc)
+1. Install your Database System ([Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads), Postgres, MySQL, etc)
 1. Enable TCP/IP for Microsoft SQL Server in **Sql Server Configuration Manager**  
 ![image](https://user-images.githubusercontent.com/47416964/89208291-58e21180-d5bc-11ea-91f6-8333b4c820ca.png)
   1. Make sure your firewall is open for the required ports. Eg SQL Server https://docs.microsoft.com/en-us/sql/sql-server/install/configure-the-windows-firewall-to-allow-sql-server-access?view=sql-server-ver15
