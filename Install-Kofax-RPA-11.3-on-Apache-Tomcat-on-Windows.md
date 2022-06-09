@@ -9,8 +9,14 @@ You need* to install Kofax RPA on Tomcat to get access to
 \**The use of Kofax RPA without Apache Tomcat is officially **deprecated** by Kofax and **not** intended for production usage.*
 ## Install Prerequsite Software
 1. Check the [11.3 Technical Specifications](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPATechnicalSpecifications_11.3.0_EN.pdf)  
-1. Download and install AdoptOpenJDK JRE 11 or higher from https://adoptium.net/temurin/releases.
-1. Download and install Apache Tomcat 9.0.50 or higher from https://tomcat.apache.org/download-90.cgi
+1. Download and install AdoptOpenJDK 11 or higher from https://adoptium.net/temurin/releases.
+1. Download and install Apache Tomcat 9.0.50 or higher from https://tomcat.apache.org/download-90.cgi.
+  * Give it a username and password for Tomcat Administrator Login.
+  * Give it the path to the JDK you installed (don't included **bin\**)  
+*C:\Program Files\Eclipse Adoptium\jdk-17.0.3.7-hotspot*  
+ * Tomcat will be visible on the Task Bar and it is running. Open it at (http://localhost:8080).  
+![image](https://user-images.githubusercontent.com/47416964/172873836-3f8a7257-ace5-4fa4-ba2b-916555b9c65a.png)
+
 1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 8.5\lib**  
   * [Microsoft SQL Server JDBC Driver](https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-2017)  
   * [PostgreSQL JDBC Driver](https://jdbc.postgresql.org/)  
