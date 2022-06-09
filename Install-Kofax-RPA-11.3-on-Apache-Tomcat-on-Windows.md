@@ -15,7 +15,8 @@ You need* to install Kofax RPA on Tomcat to get access to
   * Give it the path to the JDK you installed (don't included **bin\**)  
 *C:\Program Files\Eclipse Adoptium\jdk-17.0.3.7-hotspot*  
  * Tomcat will be visible on the Task Bar and it is running. Open it at (http://localhost:8080).  
-![image](https://user-images.githubusercontent.com/47416964/172873836-3f8a7257-ace5-4fa4-ba2b-916555b9c65a.png)
+![image](https://user-images.githubusercontent.com/47416964/172873836-3f8a7257-ace5-4fa4-ba2b-916555b9c65a.png)  
+![image](https://user-images.githubusercontent.com/47416964/172874119-67ae7544-7250-4cbb-885a-6f15440a8c77.png)  
 
 1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 8.5\lib**  
   * [Microsoft SQL Server JDBC Driver](https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-2017)  
