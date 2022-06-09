@@ -8,9 +8,9 @@ You need* to install Kofax RPA on Tomcat to get access to
   
 \**The use of Kofax RPA without Apache Tomcat is officially **deprecated** by Kofax and **not** intended for production usage.*
 ## Install Prerequsite Software
-1. Check the [11.0 Technical Specifications](https://knowledge.kofax.com/Robotic_Process_Automation/00_Product_Documentation__User_Guides_and_Video_Tutorials/00_Kapow_Product_Documentation_Master/Kofax_RPA_11.0_Product_Documentation/All_Kofax_RPA_11.0_Product_Documentation) [(11.2)](https://docshield.kofax.com/RPA/en_US/11.2.0_ea1ydbmwk9/print/KofaxRPATechnicalSpecifications_11.2.0_EN.pdf) [(11.3)](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPATechnicalSpecifications_11.3.0_EN.pdf)  to find the versions of Java and Tomcat supported by Kofax RPA 
-1. Download and install AdoptOpenJDK JRE 11.0.x from https://adoptium.net/temurin/releases.
-1. Download and install Apache Tomcat 8.5 from https://tomcat.apache.org/download-80.cgi
+1. Check the [11.3 Technical Specifications](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPATechnicalSpecifications_11.3.0_EN.pdf)  
+1. Download and install AdoptOpenJDK JRE 11 or higher from https://adoptium.net/temurin/releases.
+1. Download and install Apache Tomcat 9.0.50 or higher from https://tomcat.apache.org/download-90.cgi
 1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 8.5\lib**  
   * [Microsoft SQL Server JDBC Driver](https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-2017)  
   * [PostgreSQL JDBC Driver](https://jdbc.postgresql.org/)  
