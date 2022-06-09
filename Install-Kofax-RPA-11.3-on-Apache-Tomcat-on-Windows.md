@@ -19,7 +19,7 @@ You need* to install Kofax RPA on Tomcat to get access to
 ![image](https://user-images.githubusercontent.com/47416964/172874119-67ae7544-7250-4cbb-885a-6f15440a8c77.png)  
 ## Install your database
 1. I downloaded Postgres 13.7 from (https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
-1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 8.5\lib**  
+1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 9.0\lib**  
   * [Microsoft SQL Server JDBC Driver](https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-2017)  
   * [PostgreSQL JDBC Driver](https://jdbc.postgresql.org/)  
   * [MySQL JDBC Connector](https://www.mysql.com/products/connector/)
