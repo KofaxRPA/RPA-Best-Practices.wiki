@@ -25,7 +25,7 @@ You need* to install Kofax RPA on Tomcat to get access to
   * [MySQL JDBC Connector](https://www.mysql.com/products/connector/)
 1. Download and install Kofax RPA from https://delivery.kofax.com.  
 Make sure that **Management Console WAR** is selected in the installation.  
-  This will put all 3 Tomcat applications **ManagementConsole.war**, **kapplets.war** and **rfs.war** into the **WebApps** folder.
+  This will put all 3 Tomcat applications **ManagementConsole.war**, **kapplets.war** and **rfs.war** into the **C:\Program Files\Kofax RPA 11.3.0.1.299 x64\WebApps** folder.
 1. Install your Database System ([Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads), [Postgres](https://www.postgresql.org/), [MySQL](https://www.mysql.com/), etc)
 ### Configure Microsoft SQL Server
   1. Enable TCP/IP for Microsoft SQL Server in **Sql Server Configuration Manager**  
