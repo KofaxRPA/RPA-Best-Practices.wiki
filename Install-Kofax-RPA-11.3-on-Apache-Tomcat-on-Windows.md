@@ -18,7 +18,8 @@ You need* to install Kofax RPA on Tomcat to get access to
 ![image](https://user-images.githubusercontent.com/47416964/172873836-3f8a7257-ace5-4fa4-ba2b-916555b9c65a.png)  
 ![image](https://user-images.githubusercontent.com/47416964/172874119-67ae7544-7250-4cbb-885a-6f15440a8c77.png)  
 ## Install your database
-1. I downloaded Postgres 13.7 from (https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
+1. Install your Database System ([Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads), [Postgres](https://www.postgresql.org/), [MySQL](https://www.mysql.com/), etc)
+  * I downloaded Postgres 13.7 from (https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
 1. Install the JDBC drivers for your database into the folder **c:\Program Files\Apache Software Foundation\Tomcat 9.0\lib**  
   * [Microsoft SQL Server JDBC Driver](https://docs.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-2017)  
   * [PostgreSQL JDBC Driver](https://jdbc.postgresql.org/)  
@@ -26,7 +27,6 @@ You need* to install Kofax RPA on Tomcat to get access to
 1. Download and install Kofax RPA from https://delivery.kofax.com.  
 Make sure that **Management Console WAR** is selected in the installation.  
   This will put all 3 Tomcat applications **ManagementConsole.war**, **kapplets.war** and **rfs.war** into the **C:\Program Files\Kofax RPA 11.3.0.1.299 x64\WebApps** folder.
-1. Install your Database System ([Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads), [Postgres](https://www.postgresql.org/), [MySQL](https://www.mysql.com/), etc)
 ### Configure Microsoft SQL Server
   1. Enable TCP/IP for Microsoft SQL Server in **Sql Server Configuration Manager**  
 ![image](https://user-images.githubusercontent.com/47416964/89208291-58e21180-d5bc-11ea-91f6-8333b4c820ca.png)
