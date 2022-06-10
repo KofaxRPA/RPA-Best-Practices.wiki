@@ -152,5 +152,7 @@ ServiceInstaller.exe -i RoboServer.conf wrapper.ntservice.account=.\%User% wrapp
 ServiceInstaller.exe -r RoboServer.conf wrapper.ntservice.name=%ServiceName%
 ```
 2. You can repeat the Service Step above with a different Port Number, eg 50002 to add more Roboservers. Each Roboserver needs its own unique Port Number.
-
+# Install Robot File System
+The Robot File System is easy to install and configure. See page 84 of the [Admin Guide](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAAdministratorsGuide_EN.pdf)  
+Note that the MC URL is http://admin:admin@localhost:8080/ManagementConsole  
 
