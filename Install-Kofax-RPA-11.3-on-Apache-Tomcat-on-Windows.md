@@ -5,6 +5,8 @@ You need* to install Kofax RPA on Tomcat to get access to
 * Access to Microsoft SQL Server, Postgres, MySQL Oracle, etc databases for your production databases
 * [SAML](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) for user management.
 * Audit log. (see chapter 8 of Administrator's Guide)  
+
+*This simple guide is for installing a stand-alone Kofax RPA on a single laptop. That is why it uses **localhost** for the machine names everywhere. Adjust accordingly if you install different components on different machines.*
   
 \**The use of Kofax RPA without Apache Tomcat is officially **deprecated** by Kofax and **not** intended for production usage.*
 ## Install Prerequsite Software
@@ -95,6 +97,19 @@ Make sure that the change **username**, **password**, **servername** and **Datab
 ```
 # Deploy Management Console to Tomcat
 1. Copy **"c:\Program Files\Kofax RPA 11.0.0.1 241 x64\WebApps\ManagementConsole.war"**
-to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"**
+to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"**.
 1. *Stop* and *Start* Tomcat from the icon in the Notification Area on the Windows Taskbar.
-1. Open the Management Console at http://localhost:8080/ManagementConsole/
+1. Open the Management Console at (http://localhost:8080/ManagementConsole/).
+
+# Add Robot Logging Database
+1. Create a database called **RPA_Logs** in your Database Admin tool.
+2. In **Management Console/Admin/General/Roboserver Log Database** Configure your database settings.
+3. Test and close.
+
+# Add Database for Robots to store and load data
+1. Create a database called **RPA_Data** in your Database Admin tool.
+1. In **Management Console/Repository/Database Mappings** delete the **objectdb** database mapping.
+2. In **Management Console/Admin/Roboservers** Click **⋮** on **Non Production** cluster and select **Cluster Settings**.
+![image](https://user-images.githubusercontent.com/47416964/173047760-8fbe5d84-74e0-4d40-85e5-579a89c399c1.png).
+2. Delete the **Development Database** that is there and click **New Database**.
+
