@@ -72,13 +72,13 @@ Make sure that the change **username**, **password**, **servername** and **Datab
 ```
 ## MySQL Version
 ```xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
 <Context useHttpOnly="true">
-<!-- Default set of monitored resources -->
-<WatchedResource>WEB-INF/web.xml</WatchedResource>
-<Resource name="jdbc/kapow/platform" auth="Container" type="javax.sql.DataSource" maxTotal="100" maxIdle="30"
- maxWaitMillis="-1" validationQuery="/* ping */" testOnBorrow="true" username="MyUser" password="MyPassword"
- driverClassName="com.mysql.jdbc.Driver"
-url="jdbc:mysql://localhost:3306/KAPOW_MC?useUnicode=yes&amp;characterEncoding=UTF-8&amp;rewriteBatchedStatements=true"/>
+	<WatchedResource>WEB-INF/web.xml</WatchedResource>
+	<Resource name="jdbc/kapow/platform" auth="Container" type="javax.sql.DataSource" maxTotal="100" maxIdle="30"
+		maxWaitMillis="-1" validationQuery="/* ping */" testOnBorrow="true" username="*****" password="*****"
+		driverClassName="com.mysql.jdbc.Driver"
+		url="jdbc:mysql://localhost:3306/Database_Name?useUnicode=yes&amp;characterEncoding=UTF-8&amp;rewriteBatchedStatements=true"/>
 </Context>
 ```
 ## PostGreSQL Version
@@ -90,7 +90,7 @@ url="jdbc:mysql://localhost:3306/KAPOW_MC?useUnicode=yes&amp;characterEncoding=U
 		username="*****" password="*****"
 		driverClassName="org.postgresql.Driver"
 		validationQuery="SELECT 1" testOnBorrow="true"
-		url="jdbc:postgresql://localhost:5432/"/>
+		url="jdbc:postgresql://localhost:5432/Database_Name"/>
 </Context>
 ```
 # Deploy Management Console to Tomcat
