@@ -112,5 +112,11 @@ to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"
 2. In **Management Console/Repository/Database Mappings** make a database mapping.  
 ![image](https://user-images.githubusercontent.com/47416964/173051535-c500fb2b-69a0-431a-9ef0-7549b00e6a20.png)
 2. In **Management Console/Settings/Design Studio** you can configure if this database is available to the Design Studio.  *Note that this guide uses **localhost** for machine names, so it will only work for a Design Studio on the same machine!*.
+# Point Design Studio at MC on Tomcat
+1. In **Design Studio** open **Settings/DesignStudioSettings/ManagementConsoles** and add a **Tomcat** entry.  
+![image](https://user-images.githubusercontent.com/47416964/173052474-1934e88d-85c7-4acb-b440-a0eb963c4294.png)  
+2. You can now see your Tomcat Management Console and the **RPA_Data** database.  
+![image](https://user-images.githubusercontent.com/47416964/173052755-034d02cf-8ecb-4fb3-9d23-7b581763c5b9.png)
+
 
 
