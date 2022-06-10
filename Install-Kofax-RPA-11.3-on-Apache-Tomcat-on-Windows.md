@@ -146,8 +146,8 @@ ServiceInstaller.exe -i RoboServer.conf wrapper.ntservice.account=.\%User% wrapp
 4. You can change its startup type to **Automatic (Delayed)**.  
 ![image](https://user-images.githubusercontent.com/47416964/173058677-b3679bf7-bcfe-45af-b8b5-c998f8fc7473.png)
 5. Check that the Roboserver appears in **Management Console/Admin/Roboservers**.
-6. If it is not running look at the Roboserver log in **C:\Users\RPA_Service\AppData\Local\Kofax RPA\11.3.0.1_299\Logs**
-You can remove the service with
+6. If it is not running look at the Roboserver log in **C:\Users\RPA_Service\AppData\Local\Kofax RPA\11.3.0.1_299\Logs**  
+2. You can remove the service with
 ```cmd
 ServiceInstaller.exe -r RoboServer.conf wrapper.ntservice.name=%ServiceName%
 ```
