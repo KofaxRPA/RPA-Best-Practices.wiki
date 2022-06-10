@@ -81,6 +81,18 @@ Make sure that the change **username**, **password**, **servername** and **Datab
 url="jdbc:mysql://localhost:3306/KAPOW_MC?useUnicode=yes&amp;characterEncoding=UTF-8&amp;rewriteBatchedStatements=true"/>
 </Context>
 ```
+## PostGreSQL Version
+```xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Context useHttpOnly="true">
+	<WatchedResource>WEB-INF/web.xml</WatchedResource>
+	<Resource name="jdbc/kapow/platform" auth="Container" type="javax.sql.DataSource" 
+		username="*****" password="*****"
+		driverClassName="org.postgresql.Driver"
+		validationQuery="SELECT 1" testOnBorrow="true"
+		url="jdbc:postgresql://localhost:5432/"/>
+</Context>
+```
 # Deploy Management Console to Tomcat
 1. Copy **"c:\Program Files\Kofax RPA 11.0.0.1 241 x64\WebApps\ManagementConsole.war"**
 to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"**
