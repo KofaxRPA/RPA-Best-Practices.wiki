@@ -5,10 +5,10 @@ You need* to install Kofax RPA on Tomcat to get access to
 * Access to Microsoft SQL Server, Postgres, MySQL Oracle, etc databases for your production databases
 * [SAML](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) for user management.
 * Audit log. (see chapter 8 of Administrator's Guide)  
-
-*This simple guide is for installing a stand-alone Kofax RPA on a single laptop. That is why it uses **localhost** for the machine names everywhere. Adjust accordingly if you install different components on different machines.*
-  
 \**The use of Kofax RPA without Apache Tomcat is officially **deprecated** by Kofax and **not** intended for production usage.*
+
+This simple guide is for installing a stand-alone Kofax RPA on a single laptop. That is why it uses **localhost** for the machine names everywhere. Adjust accordingly if you install different components on different machines.
+
 ## Install Prerequsite Software
 1. Check the [11.3 Technical Specifications](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPATechnicalSpecifications_11.3.0_EN.pdf)  
 1. Download and install AdoptOpenJDK 11 or higher from https://adoptium.net/temurin/releases.
@@ -52,12 +52,8 @@ You will need to create 5 databases/Schemas for Kofax RPA
 
 You could put all of these together in one database, but is better to keep them separate. Kofax Analytics only needs to see the Log database - it should not be able to see robots or credentials data.  
 The Robot data database should definitely be separate, because robot developers need to have write access to it and it could potentially contain personal or customer information which underlay strong data security policies, and you definitely do not want robot developers have read/write/drop access to Management Console data. The audit database contains far more information than Kofax Analytics can or should see and is definitely not a database that robot developers should be able to see or edit, because they are also being audited!  
-# Create Database Tables
-In the folder **c:\Program Files\Kofax RPA 11.0.0.1 241 x64\documentation\sql** you will find the database scripts that you need to run in your SQL Management Tool.
-  * The Management Console requires both the **mc** script and  the **quartz** scheduler script.  
-  * Run the **logdb** scripts
 
-# Configure Management Console in Tomcat
+# Configure Tomcat
 You will need to create the following file **C:\Program Files\Apache Software Foundation\Tomcat 8.5\conf\Catalina\localhost\ManagementConsole.xml** so that the Management Console can connect to the SQL Databases. See page 33 of [Administrator's Guide 11.3](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAAdministratorsGuide_EN.pdf).  
 Make sure that the change **username**, **password**, **servername** and **DatabaseName** in the XML file.  
 ## SQL Server Version
@@ -111,5 +107,10 @@ to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"
 1. In **Management Console/Repository/Database Mappings** delete the **objectdb** database mapping.
 2. In **Management Console/Admin/Roboservers** Click **⋮** on **Non Production** cluster and select **Cluster Settings**.
 ![image](https://user-images.githubusercontent.com/47416964/173047760-8fbe5d84-74e0-4d40-85e5-579a89c399c1.png).
-2. Delete the **Development Database** that is there and click **New Database**.
+2. Click **New Database** and configure the database **RPA_Data**.
+2. Test and close.
+2. In **Management Console/Repository/Database Mappings** make a database mapping.  
+![image](https://user-images.githubusercontent.com/47416964/173051535-c500fb2b-69a0-431a-9ef0-7549b00e6a20.png)
+
+
 
