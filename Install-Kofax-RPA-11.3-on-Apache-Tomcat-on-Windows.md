@@ -122,11 +122,9 @@ to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"
 1. In **MC/Admin/Users&groups/Users** create a user called **Roboserver**.
 2. In **MC/Admin/Users&groups/Groups** create a group **Roboservers** and add the user *Roboserver*.  
 ![image](https://user-images.githubusercontent.com/47416964/173053423-f6d77267-57e0-438a-b7a4-0fd10a5d0f3a.png)
-2. In **MC/Admin/Projects/DefaultProject/Edit/Permissions** add the Project Role *Roboserver* with the Group **Roboservers**.
+2. In **MC/Admin/Projects/DefaultProject/Edit/Permissions** add the Project Role **RoboServer** with the Group **Roboservers**.
 ![image](https://user-images.githubusercontent.com/47416964/173059799-e5b0cc9c-ea1a-40c0-a891-b2132c102218.png)
-
-
-2. Create a local user account called **RPA_Service** in Windows **Add, edit or remove other users**.  
+2. In **Windows/Add, edit or remove other users** Create a local user account called **RPA_Service**  .  
 ![image](https://user-images.githubusercontent.com/47416964/173056726-eea30e0d-5a20-48d1-88cf-703a2c7196b7.png)
 2. Give this user permission to run Windows Services in Windows **Local Security Policy/LocalPolicies/Log on as a service**.  
 ![image](https://user-images.githubusercontent.com/47416964/173057023-37e8e173-0240-4533-b5a9-cfce7aefdda4.png)
