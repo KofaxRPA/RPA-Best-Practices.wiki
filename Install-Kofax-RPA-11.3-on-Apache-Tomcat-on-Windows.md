@@ -111,6 +111,6 @@ to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"
 2. Test and close.
 2. In **Management Console/Repository/Database Mappings** make a database mapping.  
 ![image](https://user-images.githubusercontent.com/47416964/173051535-c500fb2b-69a0-431a-9ef0-7549b00e6a20.png)
-
+2. In **Management Console/Settings/Design Studio** you can configure if this database is available to the Design Studio.  *Note that this guide uses **localhost** for machine names, so it will only work for a Design Studio on the same machine!*.
 
 
