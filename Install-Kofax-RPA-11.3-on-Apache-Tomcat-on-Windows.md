@@ -117,6 +117,42 @@ to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"
 ![image](https://user-images.githubusercontent.com/47416964/173052474-1934e88d-85c7-4acb-b440-a0eb963c4294.png)  
 2. You can now see your Tomcat Management Console and the **RPA_Data** database.  
 ![image](https://user-images.githubusercontent.com/47416964/173052755-034d02cf-8ecb-4fb3-9d23-7b581763c5b9.png)
+# Add a Roboserver as a Windows Service
+*See page 88 of (Admin Guide)[http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAAdministratorsGuide_EN.pdf]*
+1. In **MC/Admin/Users&groups/Users** create a user called **Roboserver**.
+2. In **MC/Admin/Users&groups/Groups** create a group **Roboservers** and add the user *Roboserver*.  
+![image](https://user-images.githubusercontent.com/47416964/173053423-f6d77267-57e0-438a-b7a4-0fd10a5d0f3a.png)
+2. In **MC/Admin/Projects/DefaultProject/Edit/Permissions** add the Project Role *Roboserver* with the Group **Roboservers**.
+![image](https://user-images.githubusercontent.com/47416964/173059799-e5b0cc9c-ea1a-40c0-a891-b2132c102218.png)
+
+
+2. Create a local user account called **RPA_Service** in Windows **Add, edit or remove other users**.  
+![image](https://user-images.githubusercontent.com/47416964/173056726-eea30e0d-5a20-48d1-88cf-703a2c7196b7.png)
+2. Give this user permission to run Windows Services in Windows **Local Security Policy/LocalPolicies/Log on as a service**.  
+![image](https://user-images.githubusercontent.com/47416964/173057023-37e8e173-0240-4533-b5a9-cfce7aefdda4.png)
+2.
+2. Open a Windows Commmand Prompt with Admin Rights and type
+```cmd
+cd "c:\Program Files\Kofax RPA 11.3.0.1.299 x64\bin"
+set Version=11.3.0.1
+set Port=50001
+set Cluster=Non Production
+set RoboserverPassword=WohpM3wTqZRg3hT7bVkF
+set MC=http://roboserver:%RoboserverPassword%@localhost:8080/ManagementConsole
+set User=RPA_Service
+set ServiceName=Kofax RPA RoboServer:%Port% %Cluster% %Version%
+ServiceInstaller.exe -i RoboServer.conf wrapper.ntservice.account=.\%User% wrapper.ntservice.password.prompt=true wrapper.ntservice.name="%ServiceName%" wrapper.ntservice.starttype="Manual" wrapper.syslog.loglevel=INFO wrapper.app.parameter.1="-p" wrapper.app.parameter.2="%Port%" wrapper.app.parameter.3="-mcUrl" wrapper.app.parameter.4="%MC%" wrapper.app.parameter.5="-cl" wrapper.app.parameter.6="%Cluster%"
+```
+2. Enter the password for the local account to run the service. 
+3. Open **Windows Services Panel**. Start the Service. The Status will change to **Running**.
+4. You can change its startup type to **Automatic (Delayed)**.  
+![image](https://user-images.githubusercontent.com/47416964/173058677-b3679bf7-bcfe-45af-b8b5-c998f8fc7473.png)
+5. Check that the Roboserver appears in **Management Console/Admin/Roboservers**.
+6. If it is not running look at the Roboserver log in **C:\Users\RPA_Service\AppData\Local\Kofax RPA\11.3.0.1_299\Logs**
+You can remove the service with
+```cmd
+ServiceInstaller.exe -r RoboServer.conf wrapper.ntservice.name=%ServiceName%
+```
 
 
 
