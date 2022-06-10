@@ -221,6 +221,7 @@ Note that the MC URL is http://admin:admin@localhost:8080/ManagementConsole
 	type="java.lang.String" override="false"/>
 </Context>
 ```
+**NOTE**:: There is an error in the XML above. Kapplets fails to start!!
 2. Restart Tomcat.
 3. Kapplets should be running at [http://localhost:8080/kapplets](http://localhost:8080/kapplets).
 4. If Kapplets fails to run look at the log in **C:\Program Files\Apache Software Foundation\Tomcat 9.0\logs\tomcat9-stdout.YYYY-MM-DD.log**.
