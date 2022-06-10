@@ -151,6 +151,6 @@ ServiceInstaller.exe -i RoboServer.conf wrapper.ntservice.account=.\%User% wrapp
 ```cmd
 ServiceInstaller.exe -r RoboServer.conf wrapper.ntservice.name=%ServiceName%
 ```
-
+2. You can repeat the Service Step above with a different Port Number, eg 50002 to add more Roboservers. Each Roboserver needs its own unique Port Number.
 
 
