@@ -117,9 +117,10 @@ to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"
 ![image](https://user-images.githubusercontent.com/47416964/173052474-1934e88d-85c7-4acb-b440-a0eb963c4294.png)  
 2. You can now see your Tomcat Management Console and the **RPA_Data** database.  
 ![image](https://user-images.githubusercontent.com/47416964/173052755-034d02cf-8ecb-4fb3-9d23-7b581763c5b9.png)
+
 # Add a Roboserver as a Windows Service
 *See page 88 of [Admin Guide](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAAdministratorsGuide_EN.pdf)*
-1. In **MC/Admin/Users&groups/Users** create a user called **Roboserver**.
+1. In **MC/Admin/Users&groups/Users** create a user called **Roboserver**. Give it a password. You will need the password in step 6.
 2. In **MC/Admin/Users&groups/Groups** create a group **Roboservers** and add the user *Roboserver*.  
 ![image](https://user-images.githubusercontent.com/47416964/173053423-f6d77267-57e0-438a-b7a4-0fd10a5d0f3a.png)
 2. In **MC/Admin/Projects/DefaultProject/Edit/Permissions** add the Project Role **RoboServer** with the Group **Roboservers**.
@@ -128,14 +129,13 @@ to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"
 ![image](https://user-images.githubusercontent.com/47416964/173056726-eea30e0d-5a20-48d1-88cf-703a2c7196b7.png)
 2. Give this user permission to run Windows Services in Windows **Local Security Policy/LocalPolicies/Log on as a service**.  
 ![image](https://user-images.githubusercontent.com/47416964/173057023-37e8e173-0240-4533-b5a9-cfce7aefdda4.png)
-2.
 2. Open a Windows Commmand Prompt with Admin Rights and type
 ```cmd
 cd "c:\Program Files\Kofax RPA 11.3.0.1.299 x64\bin"
 set Version=11.3.0.1
 set Port=50001
 set Cluster=Non Production
-set RoboserverPassword=WohpM3wTqZRg3hT7bVkF
+set RoboserverPassword=*****
 set MC=http://roboserver:%RoboserverPassword%@localhost:8080/ManagementConsole
 set User=RPA_Service
 set ServiceName=Kofax RPA RoboServer:%Port% %Cluster% %Version%
