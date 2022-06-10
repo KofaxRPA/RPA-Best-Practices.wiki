@@ -118,7 +118,7 @@ to the folder **"c:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps"
 2. You can now see your Tomcat Management Console and the **RPA_Data** database.  
 ![image](https://user-images.githubusercontent.com/47416964/173052755-034d02cf-8ecb-4fb3-9d23-7b581763c5b9.png)
 # Add a Roboserver as a Windows Service
-*See page 88 of (Admin Guide)[http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAAdministratorsGuide_EN.pdf]*
+*See page 88 of [Admin Guide](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAAdministratorsGuide_EN.pdf)*
 1. In **MC/Admin/Users&groups/Users** create a user called **Roboserver**.
 2. In **MC/Admin/Users&groups/Groups** create a group **Roboservers** and add the user *Roboserver*.  
 ![image](https://user-images.githubusercontent.com/47416964/173053423-f6d77267-57e0-438a-b7a4-0fd10a5d0f3a.png)
