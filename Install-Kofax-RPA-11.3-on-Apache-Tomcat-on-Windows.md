@@ -56,7 +56,7 @@ In the folder **c:\Program Files\Kofax RPA 11.0.0.1 241 x64\documentation\sql** 
   * Run the **logdb** scripts
 
 # Configure Management Console in Tomcat
-You will need to create the following file **C:\Program Files\Apache Software Foundation\Tomcat 8.5\conf\Catalina\localhost\ManagementConsole.xml** so that the Management Console can connect to the SQL Databases. See page 39 of [Administrator's Guide 11.2](https://docshield.kofax.com/RPA/en_US/11.2.0_ea1ydbmwk9/print/KofaxRPAAdministratorsGuide_EN.pdf).  
+You will need to create the following file **C:\Program Files\Apache Software Foundation\Tomcat 8.5\conf\Catalina\localhost\ManagementConsole.xml** so that the Management Console can connect to the SQL Databases. See page 33 of [Administrator's Guide 11.3](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAAdministratorsGuide_EN.pdf).  
 Make sure that the change **username**, **password**, **servername** and **DatabaseName** in the XML file.  
 ## SQL Server Version
 ```xml
