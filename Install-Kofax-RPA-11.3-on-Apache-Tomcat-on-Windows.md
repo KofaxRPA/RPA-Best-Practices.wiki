@@ -158,70 +158,64 @@ Note that the MC URL is http://admin:admin@localhost:8080/ManagementConsole
 # Install Kapplets
 *This is the configuration for PostgreSQL*.  
 
-1. Create a Table **RPA_Kapplets** in the Database.
+1. Create a new Database called **RPA_Kapplets**.
 2. Copy **C:\Program Files\Kofax RPA 11.3.0.1.299 x64\WebApps\kapplets.war** to **C:\Program Files\Apache Software Foundation\Tomcat 9.0\webapps**
 2. Create file **C:\Program Files\Apache Software Foundation\Tomcat 9.0\conf\Catalina\localhost\kapplets.xml** with following content. [Installation Guide](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAInstallationGuide_EN.pdf) page 40.
-*see [Installation Guide](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAInstallationGuide_EN.pdf) page 38 for Postgres environment variables*.    
+*see [Installation Guide](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAInstallationGuide_EN.pdf) page 38 for Postgres environment variables*.  
+### PostgreSQL version  
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Context useHttpOnly="true">
-<!-- Default set of monitored resources -->
-<WatchedResource>WEB-INF/web.xml</WatchedResource>
-<Resource name="jdbc/kapow/kapplets"
-    auth="Container"
-    type="javax.sql.DataSource"
-    initialSize="5"
-    maxTotal="100"
-    maxIdle="10"
-    maxWaitMillis="-1"
-    validationQuery="SELECT 1"
-    testOnBorrow="true"
-    testWhileIdle="true"
-    username="postgres"
-    password="admin"
-    driverClassName="org.postgresql.Driver"
-    url="jdbc:postgresql://localhost:5432/RPA_Kapplets"
-    factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"/>
-<Environment name="spring.datasource.jndi-name"
-    value="jdbc/kapow/kapplets" type="java.lang.String" override="false"/>
-<Environment name="spring.jpa.database-platform"
-    value="org.hibernate.dialect.MySQL8Dialect" type="java.lang.String"
-    override="false"/>
-<Environment name="kapplets.services.mc.connection.url"
-    value="http://admin:admin@localhost:8080/ManagementConsole/"
-    type="java.lang.String" override="false"/>
-    <!-- url user can access with browser -->
-<Environment name="kapplets.services.mc.connection.oauth.kapplets-base-url"
-    value="http://localhost:8080/kapplets/"
-    type="java.lang.String" override="false"/>
-    <!-- url user can access with browser -->
-<Environment name="kapplets.services.mc.connection.oauth.mc-base-url"
-    value="http://localhost:8080/ManagementConsole/"
-    type="java.lang.String" override="false"/>
-<Environment name="kapplets.services.execution.request.priority"
-	value="MEDIUM"
-	type="java.lang.String" override="false"/>
-<Environment name="spring.datasource.username"
-	value="postgres"
-	type="java.lang.String" override="false"/>
-<Environment name="spring.datasource.password"
-	value="admin"
-	type="java.lang.String" override="false"/>
-<Environment name="spring.datasource.url"
-	value="jdbc:postgresql://localhost:5432/RPA_Kapplets"
-	type="java.lang.String" override="false"/>
-<Environment name="spring.datasource.driverClassName"
-	value="org.postgresql.Driver"
-	type="java.lang.String" override="false"/>
-<Environment name="spring.jpa.database-platform"
-	value="org.hibernate.dialect.PostgreSQL10Dialect"
-	type="java.lang.String" override="false"/>
-<Environment name="spring.quartz.properties.org.quartz.jobStore.driverDelegateClass"
-	value="org.quartz.impl.jdbcjobstore.PostgreSQLDelegate"
-	type="java.lang.String" override="false"/>
+    <!-- Default set of monitored resources -->
+    <WatchedResource>WEB-INF/web.xml</WatchedResource>
+    <Resource name="jdbc/kapow/kapplets"
+        auth="Container"
+        type="javax.sql.DataSource"
+        initialSize="5"
+        maxTotal="100"
+        maxIdle="10"
+        maxWaitMillis="-1"
+        validationQuery="SELECT 1"
+        testOnBorrow="true"
+        testWhileIdle="true"
+        username="postgres"
+        password="admin"
+        driverClassName="org.postgresql.Driver"
+        url="jdbc:postgresql://localhost:5432/RPA_Kapplets"
+        factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"/>
+    <Environment name="spring.datasource.jndi-name" value="jdbc/kapow/kapplets" type="java.lang.String" override="false"/>
+    <Environment name="spring.jpa.database-platform" value="org.hibernate.dialect.PostgreSQL10Dialect" type="java.lang.String" override="false"/>
+    <!-- OAuth-->
+    <Environment name="kapplets.services.mc.connection.url" value="http://localhost:8080/ManagementConsole/" type="java.lang.String" override="false"/>
+        <!-- url user can access with browser -->
+    <Environment name="kapplets.services.mc.connection.oauth.kapplets-base-url" value="http://localhost:8080/kapplets" type="java.lang.String" override="false"/>
+        <!-- url user can access with browser -->
+    <Environment name="kapplets.services.mc.connection.oauth.mc-base-url" value="http://localhost:8080/ManagementConsole" type="java.lang.String" override="false"/>
+    <Environment name="kapplets.services.execution.request.priority" value="MEDIUM" type="java.lang.String" override="false"/>
+    <!-- PostgreSQL Database-->
+    <Environment name="spring.datasource.username" value="postgres" type="java.lang.String" override="false"/>
+    <Environment name="spring.datasource.password" value="admin" type="java.lang.String" override="false"/>
+    <Environment name="spring.datasource.url" value="jdbc:postgresql://localhost:5432/RPA_Kapplets" type="java.lang.String" override="false"/>
+    <Environment name="spring.datasource.driverClassName" value="org.postgresql.Driver" type="java.lang.String" override="false"/>
+    <Environment name="spring.jpa.database-platform" value="org.hibernate.dialect.PostgreSQL10Dialect" type="java.lang.String" override="false"/>
+    <Environment name="spring.quartz.properties.org.quartz.jobStore.driverDelegateClass" value="org.quartz.impl.jdbcjobstore.PostgreSQLDelegate" type="java.lang.String" override="false"/>
+    <!--Timeouts-->
+    <Environment name="kapplets.services.execution.watcher.timeout" value="190" type="java.lang.String" orderride="false"/>
+    <Environment name="kapplets.services.execution.purge.timeout" value="365" type="java.lang.String" orderride="false"/>
 </Context>
 ```
-**NOTE**:: There is an error in the XML above. Kapplets fails to start!!  
-1. Restart Tomcat.
-3. Kapplets should be running at [http://localhost:8080/kapplets](http://localhost:8080/kapplets).
+2. Restart Tomcat.
+2. Open [Management Console/Admin/OAuthServer](http://localhost:8080/ManagementConsole/admin/o-auth-server)
+3. Show and Copy the **Client Secret** into the clipboard.  
+![image](https://user-images.githubusercontent.com/47416964/173615714-1fff5210-27f2-43aa-9d81-7ad8b7b08b1c.png)  
+3. Open Kapplets [http://localhost:8080/kapplets](http://localhost:8080/kapplets). You will see **Kapplets OAuth client secret is not set**.  
+![image](https://user-images.githubusercontent.com/47416964/173615894-a14f17ca-a8b6-4ea6-969c-aa26efcb243a.png)  
+4. Click **If you are an administrator...**  
+![image](https://user-images.githubusercontent.com/47416964/173616051-3a9d5225-5b9d-4437-88df-c809cdc9950c.png)  
+5. Paste the Client Secret and click **Update**.  
+![image](https://user-images.githubusercontent.com/47416964/173616232-37b37fdd-8f3c-4dcb-a98a-2e7b080d830c.png)
+5. Success! You are now logged into Kapplets.  
+![image](https://user-images.githubusercontent.com/47416964/173616372-54c41fa7-3f84-4fae-b6d1-73cfedbe409e.png)
+
+4. Paste the **Client Secret** into Kapplets.
 4. If Kapplets fails to run look at the log in **C:\Program Files\Apache Software Foundation\Tomcat 9.0\logs\tomcat9-stdout.YYYY-MM-DD.log**.
