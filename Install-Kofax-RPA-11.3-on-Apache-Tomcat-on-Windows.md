@@ -216,6 +216,4 @@ Note that the MC URL is http://admin:admin@localhost:8080/ManagementConsole
 ![image](https://user-images.githubusercontent.com/47416964/173616232-37b37fdd-8f3c-4dcb-a98a-2e7b080d830c.png)
 5. Success! You are now logged into Kapplets.  
 ![image](https://user-images.githubusercontent.com/47416964/173616372-54c41fa7-3f84-4fae-b6d1-73cfedbe409e.png)
-
-4. Paste the **Client Secret** into Kapplets.
 4. If Kapplets fails to run look at the log in **C:\Program Files\Apache Software Foundation\Tomcat 9.0\logs\tomcat9-stdout.YYYY-MM-DD.log**.
