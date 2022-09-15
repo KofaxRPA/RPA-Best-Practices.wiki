@@ -11,7 +11,7 @@ This simple guide is for installing a stand-alone Kofax RPA on a single laptop. 
 
 ## Install Prerequsite Software
 1. Check the [11.3 Technical Specifications](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPATechnicalSpecifications_11.3.0_EN.pdf)  
-1. Download and install AdoptOpenJDK 11 or higher from https://adoptium.net/temurin/releases.
+1. Download and install AdoptOpenJDK 11 or higher from https://adoptium.net/temurin/releases. *please use a version earlier than 17 if you need LDAP*.
 1. Download and install Apache Tomcat 9.0.50 or higher from https://tomcat.apache.org/download-90.cgi.
   * Give it a username and password for Tomcat Administrator Login.
   * Give it the path to the JDK you installed (don't included **bin\**)  
