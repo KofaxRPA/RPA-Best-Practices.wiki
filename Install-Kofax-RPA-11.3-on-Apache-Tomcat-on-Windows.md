@@ -66,7 +66,7 @@ you will need to add **;encrypt=false** when using SQL Server 2019, as it defaul
 		username="*****" password="*****"
 		driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
 		validationQuery="SELECT 1" testOnBorrow="true"
-		url="jdbc:sqlserver://${ServerName};databaseName=${Schema}\*****:1433;databaseName=*****"/>
+		url="jdbc:sqlserver://${ServerName}:1433;databaseName=${Schema}"/>
 </Context>
 ```
 ## MySQL Version
