@@ -55,7 +55,7 @@ The Robot data database should definitely be separate, because robot developers 
 
 # Configure Tomcat
 You will need to create the following file **C:\Program Files\Apache Software Foundation\Tomcat 8.5\conf\Catalina\localhost\ManagementConsole.xml** so that the Management Console can connect to the SQL Databases. See page 33 of [Administrator's Guide 11.3](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAAdministratorsGuide_EN.pdf).  
-Make sure that the change **username**, **password**, **servername** and **DatabaseName** in the XML file.  
+Make sure that the change **username**, **password**, **servername** and **DatabaseName** for the Management Console database (eg **rpa_mc**) in the XML file.  
 ## SQL Server Version
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
