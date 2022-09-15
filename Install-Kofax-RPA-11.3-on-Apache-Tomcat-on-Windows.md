@@ -57,6 +57,7 @@ The Robot data database should definitely be separate, because robot developers 
 You will need to create the following file **C:\Program Files\Apache Software Foundation\Tomcat 8.5\conf\Catalina\localhost\ManagementConsole.xml** so that the Management Console can connect to the SQL Databases. See page 33 of [Administrator's Guide 11.3](http://docshield.kofax.com/RPA/en_US/11.3.0_5cdzhlgb3t/print/KofaxRPAAdministratorsGuide_EN.pdf).  
 Make sure that the change **username**, **password**, **servername** and **DatabaseName** for the Management Console database (eg **rpa_mc**) in the XML file.  
 ## SQL Server Version
+you will need to add **;encrypt=false** when using SQL Server 2019, as it defaults to encryption being on.
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <Context useHttpOnly="true">
@@ -65,7 +66,7 @@ Make sure that the change **username**, **password**, **servername** and **Datab
 		username="*****" password="*****"
 		driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
 		validationQuery="SELECT 1" testOnBorrow="true"
-		url="jdbc:sqlserver://localhost\*****:1433;databaseName=*****"/>
+		url="jdbc:sqlserver://${ServerName};databaseName=${Schema}\*****:1433;databaseName=*****"/>
 </Context>
 ```
 ## MySQL Version
